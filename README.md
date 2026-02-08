@@ -1,6 +1,9 @@
 - created Netflix app
 - Tailwind
-
+- Routing
+- SignIN/up
+- useRef
+- FormValidation
 
 #Features
 Login/Sign up
@@ -8,7 +11,6 @@ Login/Sign up
     -redirect to browse
     -Header
     -Login
-
 
 - Browse (After Authentication)
  - Header
