@@ -4,6 +4,10 @@
 - SignIN/up
 - useRef
 - FormValidation
+- Authentication
+- Implement SignIn/Up user api
+- Hoisted on Firebase 
+- Created Redux store
 
 #Features
 Login/Sign up
