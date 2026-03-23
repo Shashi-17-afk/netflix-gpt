@@ -2,7 +2,7 @@ import { initializeApp } from "firebase/app";
 import { getAnalytics } from "firebase/analytics";
 import { getAuth } from "firebase/auth";
 const firebaseConfig = {
-  apiKey: "AIzaSyAH8KZAO6ZnXx21Gxx4Bwe3lAL8pkkj5Tk",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "netflixgpt-cb5fe.firebaseapp.com",
   projectId: "netflixgpt-cb5fe",
   storageBucket: "netflixgpt-cb5fe.firebasestorage.app",
